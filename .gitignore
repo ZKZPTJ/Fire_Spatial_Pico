@@ -5,7 +5,9 @@
 /local.properties
 /*_BurstDebugInformation_DoNotShip/
 /launcher/build/
+/launcher/.cxx/
 /unityLibrary/build/
 /unityLibrary/.cxx/
 /unityLibrary/symbols/
 /unityLibrary/xrmanifest.androidlib/build/
+/unityLibrary/xrmanifest.androidlib/.cxx/
